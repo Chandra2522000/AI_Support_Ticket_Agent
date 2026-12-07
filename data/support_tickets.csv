@@ -1,0 +1,9 @@
+ticket_id,customer_message,category,priority,status
+T001,I forgot my password and cannot log in,Account,High,Open
+T002,My payment was deducted twice,Billing,Critical,Open
+T003,How can I update my email address,Account,Low,Open
+T004,The application crashes whenever I open it,Technical,Critical,Open
+T005,I have not received my order yet,Delivery,High,Open
+T006,How do I download my invoice,Billing,Low,Open
+T007,My account has been locked,Account,High,Open
+T008,The website is loading very slowly,Technical,Medium,Open

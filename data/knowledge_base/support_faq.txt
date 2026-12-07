@@ -1,0 +1,61 @@
+# Customer Support Knowledge Base
+
+## 1. Password Reset
+If a customer forgets their password:
+- Open the login page.
+- Click Forgot Password.
+- Enter the registered email address.
+- Follow the password reset link received by email.
+- Create a new password.
+
+## 2. Duplicate Payment
+If a customer reports being charged twice:
+- Verify the transaction history.
+- Check whether both transactions were successful.
+- If duplicate charges are confirmed, escalate the issue to the billing team.
+- Do not promise a refund before verification.
+
+## 3. Update Email Address
+To update an email address:
+- Log in to the customer account.
+- Navigate to Profile Settings.
+- Select Edit Email.
+- Enter the new email address.
+- Complete email verification.
+
+## 4. Application Crash
+If the application crashes:
+- Restart the application.
+- Check the internet connection.
+- Clear the application cache.
+- Update the application to the latest version.
+- If the issue continues, escalate to technical support.
+
+## 5. Delayed Delivery
+If an order has not arrived:
+- Check the order status.
+- Verify the expected delivery date.
+- Review the tracking information.
+- If the delivery is overdue, escalate to the delivery team.
+
+## 6. Download Invoice
+To download an invoice:
+- Log in to the customer account.
+- Open Order History.
+- Select the relevant order.
+- Click Download Invoice.
+
+## 7. Locked Account
+If a customer account is locked:
+- Verify the customer's identity using the approved process.
+- Check the account status.
+- Follow the account recovery procedure.
+- Escalate to the account support team if access cannot be restored.
+
+## 8. Slow Website
+If the website loads slowly:
+- Check the internet connection.
+- Refresh the browser.
+- Clear browser cache and cookies.
+- Try another supported browser.
+- Escalate to technical support if the issue persists.

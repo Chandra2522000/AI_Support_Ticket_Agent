@@ -1,0 +1,15 @@
+
+streamlit==1.65.0
+pandas==2.3.3
+numpy==2.2.6
+scikit-learn==1.7.2
+
+langchain==1.4.10
+langgraph==1.2.25
+langchain-community==0.4.2
+langchain-ollama==1.1.0
+langchain-huggingface==1.2.3
+langchain-text-splitters
+
+faiss-cpu==1.16.1
+sentence-transformers==6.3.0
